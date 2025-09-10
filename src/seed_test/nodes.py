@@ -63,7 +63,7 @@ class ImageSenderPS222:
                 }
     
     RETURN_TYPES = ("IMAGE",)
-    FUNCTION = "doit2"
+    FUNCTION = "doit3"
 
     CATEGORY = "Amor"
 
@@ -107,7 +107,7 @@ class ImageSenderPS222:
 
         return image, mask.unsqueeze(0), ui_item
 
-    def doit2(self, images, image, send_PS, unique_id, extra_pnginfo, image_path):
+    def doit3(self, images, image, send_PS, unique_id, extra_pnginfo, image_path):
         need_refresh = False
 
         if unique_id not in core.preview_bridge_cache:
