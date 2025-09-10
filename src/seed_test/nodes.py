@@ -24,7 +24,7 @@ class Seed_test222:
         return {"required": {
                      "schedule_for_cycle": (s.schedules,),
                      "target_denoise": ("FLOAT", {"default": 0.3, "min": 0.0, "max": 1.0, "step": 0.01}),
-                     "step_seed": ("INT", {"default": 1, "min": 1, "max": 10, "step": 1}),
+                     "step_seed": ("INT", {"default": 1, "min": 1, "max": 20, "step": 1}),
                     },
                 }
 
